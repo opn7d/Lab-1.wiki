@@ -30,6 +30,14 @@ Very simple program, has Person, Flight, Employee, and Passenger classes. The Em
 
 **Question 4**
 
+The fourth question is us fetching comparison of the clustering algorithms in scikit-learn. 
+
+![](https://i.ibb.co/5Lw5DDJ/lab1-4-code.jpg)
+
+![](https://i.ibb.co/TY08KD5/lab1-4-output-1.jpg)
+
+![](https://i.ibb.co/8cJDn1F/lab1-4-output-3.jpg)
+
 **Question 5**
 
 Perform exploratory data analysis on the dataset and apply three classification algorithms on the chosen data set.
