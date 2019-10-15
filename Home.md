@@ -2,6 +2,9 @@ Lab #1
 
 **Question 1**
 
+Had to find the longest substring in a given input, this was fairly straightforward. All you have to do is return it.
+
+![](https://i.ibb.co/chnCp9h/lab1-1-code-output.jpg)
 
 **Question 2**
 
@@ -29,6 +32,22 @@ Very simple program, has Person, Flight, Employee, and Passenger classes. The Em
 
 **Question 5**
 
+Perform exploratory data analysis on the dataset and apply three classification algorithms on the chosen data set.
+
+![](https://i.ibb.co/TqHXt86/lab1-5-code-1.jpg)
+
+![](https://i.ibb.co/r51MBPc/lab1-5-output-confusion-matrix.jpg)
+
+![](https://i.ibb.co/2gyjdmr/lab1-5-output-classification-report.jpg)
+
+![](https://i.ibb.co/WKVY71x/lab1-5-output-accuracy-score.jpg)
+
+![](https://i.ibb.co/TK2ftfq/lab1-5-code-2.jpg)
+
+![](https://i.ibb.co/6RBwFgw/lab1-5-output-corr-matrix.jpg)
+
+![](https://i.ibb.co/WGnr808/lab1-5-output-heatwave.jpg)
+
 **Question 6**
 
 _Apply K-means to dataset of your choice, evaluate silhouette score, and find the best K according to elbow method_
@@ -43,6 +62,14 @@ We used the glass dataset (from lesson 4, or https://www.kaggle.com/uciml/glass/
 
 
 **Question 7**
+
+The images really explain what's happening, but we exhibit tokenization, lemmatization, trigrams, and returning concatenating results.
+
+![](https://i.ibb.co/Mfq9FSh/lab1-7-code-2.jpg)
+
+![](https://i.ibb.co/nMhXg7Z/lab1-7-output.jpg)
+
+![](https://i.ibb.co/BfF8D5G/lab1-7-code-1.jpg)
 
 **Question 8**
 
