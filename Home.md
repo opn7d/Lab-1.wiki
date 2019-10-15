@@ -45,3 +45,19 @@ We used the glass dataset (from lesson 4, or https://www.kaggle.com/uciml/glass/
 **Question 7**
 
 **Question 8**
+
+_Multiple Regression, evaluate R^2 as well as RMSE_
+
+Used a dataset from Kaggle (https://www.kaggle.com/unsdsn/world-happiness), the 2015 World Happiness Report by the Sustainable Development Solutions Network. You can see the skew and the target skew as well as using the Happiness Score as the correlating factor. There are nulls for this data, but included in the code it can catch them and print them out from the data. You can see any underlying null factors if it would affect the data. 
+
+![](https://i.ibb.co/nzKjKhc/q81.jpg)
+
+![](https://i.ibb.co/2Sg8zqM/q82.jpg)
+
+![](https://i.ibb.co/kSrvHQK/q83.jpg)
+
+![](https://i.ibb.co/cLf5g90/q84.jpg)
+
+![](https://i.ibb.co/Tk3djKr/q85.jpg)
+
+![](https://i.ibb.co/JBGkJ9k/q86.jpg)
