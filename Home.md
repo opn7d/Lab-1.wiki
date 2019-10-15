@@ -1,3 +1,8 @@
+Lab #1
+
+**Question 1**
+
+
 **Question 2**
 
 _Convert a list of tuples into a dictionary in sorted order_
@@ -19,3 +24,24 @@ Very simple program, has Person, Flight, Employee, and Passenger classes. The Em
 ![subclasses](https://i.ibb.co/VgLcckK/q3c2.jpg)
 
 ![output](https://i.ibb.co/Q6DS9tW/q3o2.jpg)
+
+**Question 4**
+
+**Question 5**
+
+**Question 6**
+
+_Apply K-means to dataset of your choice, evaluate silhouette score, and find the best K according to elbow method_
+
+We used the glass dataset (from lesson 4, or https://www.kaggle.com/uciml/glass/downloads/glass-classification) to apply k-means and find the silhouette score. After looking at the elbow method model and trying various k, I determined that 4 was the best k clusters for the model. The silhouette score was around .47384. 
+
+![input](https://i.ibb.co/smnrhJ6/q6i.jpg)
+
+![elbow method](https://i.ibb.co/FghH4W1/q6m.jpg)
+
+![silhouette score](https://i.ibb.co/bWfj3qZ/q6o.jpg)
+
+
+**Question 7**
+
+**Question 8**
